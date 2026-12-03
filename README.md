@@ -1,6 +1,6 @@
 # The Apology After the Wrong Fix
 
-[![make.fun](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16.svg)](https://make.fun/c/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16)
+[![make.fun](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16.svg)](https://make.fun/c/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16) [![rank](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/funtoons/apology-wrong-fix-20261203/rank.svg)](https://make.fun/c/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16) [![reward](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/funtoons/apology-wrong-fix-20261203/reward.svg)](https://make.fun/c/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16)
 
 A one-line apology from an AI agent that confidently fixed the wrong bug,
 entered in the make.fun competition
